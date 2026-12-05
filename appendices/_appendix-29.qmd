@@ -1,0 +1,19 @@
+## ক্রোড়পত্র-২৯ {#sec-appendix-29}
+
+(নির্দেশ নম্বর-১৮৪)
+
+### এক মাসেরও অধিককালের অনিষ্পন্ন বিষয়াদির বিবরণ
+
+[ওয়ার্ড ফাইল ডাউনলোড করুন (.docx)](appendix-downloads/appendix-29.docx){.btn .btn-primary download=""}
+
+::: {.table-responsive}
+
+<table class="table table-bordered"><thead><tr><th>ক্রমিক সংখ্যা</th><th>নথি/ডায়ারি নম্বর</th><th>প্রাপ্তির তারিখ</th><th>বিষয়</th><th>তারিখসহ কেন এবং কোথায় অপেক্ষমাণ</th><th>গৃহীত ব্যবস্থা</th></tr><tr><th>১</th><th>২</th><th>৩</th><th>৪</th><th>৫</th><th>৬</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>
+<p style="text-align:right">শাখার দায়িত্বপ্রাপ্ত কর্মকর্তার স্বাক্ষর</p>
+<p style="text-align:right">নাম .................................</p>
+<p style="text-align:right">পদনাম .............................</p>
+<p style="text-align:right">তারিখ ..............................</p>
+<p style="text-align:right">ফোন : ..............................</p>
+<p style="text-align:right">ই-মেইল : ..........................</p>
+
+:::

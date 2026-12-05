@@ -1,0 +1,21 @@
+## ক্রোড়পত্র-৮ {#sec-appendix-08}
+
+(নির্দেশ নম্বর-৬১)
+
+### মুদ্রণালয় নিবন্ধনবহি
+
+[ওয়ার্ড ফাইল ডাউনলোড করুন (.docx)](appendix-downloads/appendix-08.docx){.btn .btn-primary download=""}
+
+::: {.table-responsive}
+
+<table class="table table-bordered">
+<thead>
+<tr><th>ক্রমিক সংখ্যা</th><th>নথি নম্বর ও বিষয়</th><th>মুদ্রণালয়ে প্রেরণের তারিখ</th><th>মুদ্রণালয় সহকারীর নাম,অনুস্বাক্ষর ও তারিখ</th><th>মুদ্রণালয় হইতে প্রুফ কপি প্রাপ্তির তারিখ</th><th>মুদ্রণালয় সহকারীর নাম, অনুস্বাক্ষর ও তারিখ</th><th>চূড়ান্ত মুদ্রিত কপি প্রাপ্তির তারিখ</th><th>মন্তব্য</th></tr>
+<tr><th>১</th><th>২</th><th>৩</th><th>৪</th><th>৫</th><th>৬</th><th>৭</th><th>৮</th></tr>
+</thead>
+<tbody>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+
+:::

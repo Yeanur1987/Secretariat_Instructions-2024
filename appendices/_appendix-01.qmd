@@ -1,0 +1,38 @@
+## ক্রোড়পত্র-১ {#sec-appendix-01}
+
+(নির্দেশ নম্বর-৩৪)
+
+### শাখা ডায়ারি নিবন্ধনবহি : প্রাপ্ত পত্রাদি ডায়ারিভুক্তকরণ
+
+[ওয়ার্ড ফাইল ডাউনলোড করুন (.docx)](appendix-downloads/appendix-01.docx){.btn .btn-primary download=""}
+
+::: {.table-responsive}
+
+<table class="table table-bordered">
+<thead>
+<tr>
+<th rowspan="2">ক্রমিক সংখ্যা</th>
+<th colspan="2">প্রাপ্ত পত্রের</th>
+<th rowspan="2">কাহার নিকট হইতে প্রাপ্ত</th>
+<th rowspan="2">পত্রের সংক্ষিপ্ত বিষয়</th>
+<th rowspan="2">নথি নম্বর</th>
+<th rowspan="2">চূড়ান্ত ব্যবস্থা গ্রহণের তারিখ</th>
+<th rowspan="2">গতিবিধির বিবরণ</th>
+<th rowspan="2">মন্তব্য</th>
+</tr>
+<tr>
+<th>পত্র সংখ্যা</th>
+<th>তারিখ ও সময়</th>
+</tr>
+<tr>
+<th>১</th><th>২</th><th>৩</th><th>৪</th><th>৫</th><th>৬</th><th>৭</th><th>৮</th><th>৯</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+
+:::
+
+টীকা : ডায়ারি নিবন্ধনবহি ল্যান্ডস্কেপে তৈরি করিতে হইবে।

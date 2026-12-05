@@ -1,0 +1,19 @@
+# RStudio temporary files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# macOS system files
+.DS_Store
+
+# Quarto temporary files
+.quarto/
+*_cache/
+
+# Previous book output directory
+/_book/
+
+# Sensitive environment variables
+.Renviron
+.env

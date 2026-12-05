@@ -1,0 +1,20 @@
+## ক্রোড়পত্র-৭ {#sec-appendix-07}
+
+(নির্দেশ নম্বর-৫৬)
+
+### নথির গতিবিধি নিবন্ধনবহি
+
+[ওয়ার্ড ফাইল ডাউনলোড করুন (.docx)](appendix-downloads/appendix-07.docx){.btn .btn-primary download=""}
+
+::: {.table-responsive}
+
+<table class="table table-bordered">
+<thead>
+<tr><th>ক্রমিক নম্বর</th><th>নথি নম্বর</th><th>বিষয়</th><th>নথি প্রেরণের তারিখ</th><th>নথির গতিবিধি (যাহার নিকট প্রেরণ করা হইবে তাহার পদনাম)</th><th>নথি গ্রহণকারীর নাম, পদবি, স্বাক্ষর, তারিখ (সিলসহ) ও মোবাইল নম্বর</th></tr>
+</thead>
+<tbody>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+
+:::

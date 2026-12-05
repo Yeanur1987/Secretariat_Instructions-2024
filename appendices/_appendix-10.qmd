@@ -1,0 +1,13 @@
+## ক্রোড়পত্র-১০ {#sec-appendix-10}
+
+{নির্দেশ নম্বর-৮১(১)}
+
+### ডাকটিকিট হিসাববহি
+
+[ওয়ার্ড ফাইল ডাউনলোড করুন (.docx)](appendix-downloads/appendix-10.docx){.btn .btn-primary download=""}
+
+::: {.table-responsive}
+
+<table class="table table-bordered"><thead><tr><th rowspan="2">তারিখ</th><th colspan="3">ডাকটিকিটের মূল্য</th><th rowspan="2">দিনের শেষে জের</th><th rowspan="2">পত্র প্রেরণকারীর নাম, পদবি ও স্বাক্ষর</th><th rowspan="2">শাখার দায়িত্বপ্রাপ্ত কর্মকর্তার স্বাক্ষর</th></tr><tr><th>হাতে বিদ্যমান</th><th>সারা দিনে প্রাপ্ত</th><th>সারা দিনে ব্যবহৃত</th></tr><tr><th>১</th><th>২</th><th>৩</th><th>৪</th><th>৫</th><th>৬</th><th>৭</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>
+
+:::

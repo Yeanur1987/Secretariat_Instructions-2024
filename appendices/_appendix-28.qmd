@@ -1,0 +1,24 @@
+## ক্রোড়পত্র-২৮ {#sec-appendix-28}
+
+(নির্দেশ নম্বর-১৮৪)
+
+### .........................মাসের অনিষ্পন্ন বিষয়াদির বিবরণ
+
+[ওয়ার্ড ফাইল ডাউনলোড করুন (.docx)](appendix-downloads/appendix-28.docx){.btn .btn-primary download=""}
+
+::: {.table-responsive}
+
+<p style="text-align:center">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</p>
+<p style="text-align:center">……….. মন্ত্রণালয়/বিভাগ</p>
+<p style="text-align:center">………….শাখা</p>
+<p style="text-align:center">www.-------.gov.bd</p>
+<table class="table table-bordered"><thead><tr><th rowspan="2">গত মাসের জের</th><th rowspan="2">বিবেচ্য মাসে প্রাপ্তি</th><th rowspan="2">বিবেচ্য মাসে নিষ্পত্তি</th><th colspan="4">মাসের শেষ কার্যদিবসে অনিষ্পন্ন</th><th rowspan="2">মন্তব্য</th></tr><tr><th>এক সপ্তাহের অধিক অথচ দুই সপ্তাহের বেশি নহে</th><th>দুই সপ্তাহের অধিক অথচ এক মাসের বেশি নহে</th><th>এক মাসের অধিক</th><th>মোট</th></tr><tr><th>১</th><th>২</th><th>৩</th><th>৪</th><th>৫</th><th>৬</th><th>৭</th><th>৮</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>
+<p>নোট : ছকে এক মাসের অধিক পুরাতন বিষয়সমূহের বিবরণ অত্যন্ত সংক্ষিপ্ত আকারে মন্তব্য কলামে উল্লেখ করিতে হইবে। ব্যক্তিগত বিষয়, যেমন : বেতন, বর্ধিত বেতন, জ্যেষ্ঠতা, শাস্তিমূলক কার্যব্যবস্থা ইত্যাদি বিষয়াবলিতে লাল কালির নিম্নরেখা প্রদান করিতে হইবে।</p>
+<p style="text-align:right">শাখার দায়িত্বপ্রাপ্ত কর্মকর্তার স্বাক্ষর</p>
+<p style="text-align:right">নাম..............................</p>
+<p style="text-align:right">পদনাম .........................</p>
+<p style="text-align:right">তারিখ ..........................</p>
+<p style="text-align:right">ফোন : ..........................</p>
+<p style="text-align:right">ই-মেইল : ......................</p>
+
+:::

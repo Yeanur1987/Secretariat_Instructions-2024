@@ -1,0 +1,13 @@
+## ক্রোড়পত্র-১৪ {#sec-appendix-14}
+
+{নির্দেশ নম্বর-৯৫(৬)(খ)}
+
+### নমুনা সূচি স্লিপ
+
+[ওয়ার্ড ফাইল ডাউনলোড করুন (.docx)](appendix-downloads/appendix-14.docx){.btn .btn-primary download=""}
+
+::: {.table-responsive}
+
+<table class="table table-bordered"><tbody><tr><td><p style="text-align:right">উপসচিব</p><p style="text-align:center">প্রেষণে কর্মরত কর্মকর্তাবৃন্দ-উপসচিব হিসাবে নিয়োগের জন্য বিশেষ ভাতা</p><p style="text-align:center">নম্বর ও এম ১-১ এস–১ এস/৬২</p></td></tr><tr><td><p style="text-align:right">বিশেষ ভাতা</p><p style="text-align:center">প্রেষণে কর্মরত কর্মকর্তাবৃন্দ-উপসচিব হিসাবে নিয়োগের জন্য বিশেষ ভাতা</p><p style="text-align:center">নম্বর ও এম ১-১ এস–১ এস/৬২</p></td></tr></tbody></table>
+
+:::

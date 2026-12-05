@@ -1,0 +1,131 @@
+# ক্রোড়পত্র {#sec-appendices}
+
+{{< include appendices/_appendix-01.qmd >}}
+
+{{< include appendices/_appendix-02.qmd >}}
+
+{{< include appendices/_appendix-03.qmd >}}
+
+{{< include appendices/_appendix-04.qmd >}}
+
+{{< include appendices/_appendix-05.qmd >}}
+
+{{< include appendices/_appendix-06.qmd >}}
+
+{{< include appendices/_appendix-06-ka.qmd >}}
+
+{{< include appendices/_appendix-07.qmd >}}
+
+{{< include appendices/_appendix-08.qmd >}}
+
+{{< include appendices/_appendix-09.qmd >}}
+
+{{< include appendices/_appendix-10.qmd >}}
+
+{{< include appendices/_appendix-11.qmd >}}
+
+{{< include appendices/_appendix-12.qmd >}}
+
+{{< include appendices/_appendix-13.qmd >}}
+
+{{< include appendices/_appendix-14.qmd >}}
+
+{{< include appendices/_appendix-15.qmd >}}
+
+{{< include appendices/_appendix-16.qmd >}}
+
+{{< include appendices/_appendix-16-ka.qmd >}}
+
+{{< include appendices/_appendix-16-kha.qmd >}}
+
+{{< include appendices/_appendix-17.qmd >}}
+
+{{< include appendices/_appendix-17-ka.qmd >}}
+
+{{< include appendices/_appendix-18.qmd >}}
+
+{{< include appendices/_appendix-18-ka.qmd >}}
+
+{{< include appendices/_appendix-19.qmd >}}
+
+{{< include appendices/_appendix-19-ka.qmd >}}
+
+{{< include appendices/_appendix-20.qmd >}}
+
+{{< include appendices/_appendix-20-ka.qmd >}}
+
+{{< include appendices/_appendix-21.qmd >}}
+
+{{< include appendices/_appendix-21-ka.qmd >}}
+
+{{< include appendices/_appendix-22.qmd >}}
+
+{{< include appendices/_appendix-22-ka.qmd >}}
+
+{{< include appendices/_appendix-23.qmd >}}
+
+{{< include appendices/_appendix-24.qmd >}}
+
+{{< include appendices/_appendix-24-ka.qmd >}}
+
+{{< include appendices/_appendix-25-ka.qmd >}}
+
+{{< include appendices/_appendix-25-kha.qmd >}}
+
+{{< include appendices/_appendix-26.qmd >}}
+
+{{< include appendices/_appendix-26-ka.qmd >}}
+
+{{< include appendices/_appendix-26-kha.qmd >}}
+
+{{< include appendices/_appendix-27.qmd >}}
+
+{{< include appendices/_appendix-28.qmd >}}
+
+{{< include appendices/_appendix-29.qmd >}}
+
+{{< include appendices/_appendix-30.qmd >}}
+
+{{< include appendices/_appendix-31.qmd >}}
+
+{{< include appendices/_appendix-32.qmd >}}
+
+{{< include appendices/_appendix-33.qmd >}}
+
+{{< include appendices/_appendix-34.qmd >}}
+
+{{< include appendices/_appendix-35.qmd >}}
+
+{{< include appendices/_appendix-36.qmd >}}
+
+{{< include appendices/_appendix-37.qmd >}}
+
+{{< include appendices/_appendix-38.qmd >}}
+
+{{< include appendices/_appendix-39.qmd >}}
+
+{{< include appendices/_appendix-40.qmd >}}
+
+{{< include appendices/_appendix-41.qmd >}}
+
+{{< include appendices/_appendix-42.qmd >}}
+
+{{< include appendices/_appendix-43.qmd >}}
+
+{{< include appendices/_appendix-44.qmd >}}
+
+{{< include appendices/_appendix-45.qmd >}}
+
+{{< include appendices/_appendix-46.qmd >}}
+
+{{< include appendices/_appendix-47.qmd >}}
+
+{{< include appendices/_appendix-48.qmd >}}
+
+{{< include appendices/_appendix-49.qmd >}}
+
+{{< include appendices/_appendix-50.qmd >}}
+
+{{< include appendices/_appendix-51.qmd >}}
+
+{{< include appendices/_appendix-52.qmd >}}

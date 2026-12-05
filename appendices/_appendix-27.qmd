@@ -1,0 +1,13 @@
+## ক্রোড়পত্র-২৭ {#sec-appendix-27}
+
+(নির্দেশ নম্বর-১৮২)
+
+### জের বিষয়াদির নিবন্ধনবহি
+
+[ওয়ার্ড ফাইল ডাউনলোড করুন (.docx)](appendix-downloads/appendix-27.docx){.btn .btn-primary download=""}
+
+::: {.table-responsive}
+
+<table class="table table-bordered"><thead><tr><th>ক্রমিক সংখ্যা</th><th>কোথা হইতে প্রাপ্ত</th><th>প্রাপ্তির তারিখ</th><th>বিষয়ের বিবরণ</th><th>স্থানান্তরের কারণ</th><th>পেশ করিবার পরবর্তী তারিখ</th><th>শাখার দায়িত্বপ্রাপ্ত কর্মকর্তার অনুস্বাক্ষর</th><th>মন্তব্য</th></tr><tr><th>১</th><th>২</th><th>৩</th><th>৪</th><th>৫</th><th>৬</th><th>৭</th><th>৮</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>
+
+:::

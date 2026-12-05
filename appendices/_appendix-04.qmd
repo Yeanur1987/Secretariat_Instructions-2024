@@ -1,0 +1,20 @@
+## ক্রোড়পত্র-৪ {#sec-appendix-04}
+
+{নির্দেশ নম্বর-৪১(১) এবং ৪৩}
+
+### চলতি নথির বিস্তারিত সূচিপত্রের নিবন্ধনবহি
+
+[ওয়ার্ড ফাইল ডাউনলোড করুন (.docx)](appendix-downloads/appendix-04.docx){.btn .btn-primary download=""}
+
+::: {.table-responsive}
+
+<table class="table table-bordered">
+<thead>
+<tr><th>ক্রমিক সংখ্যা</th><th>নথির শিরোনাম ও নথি নম্বর</th><th>মন্তব্য</th></tr>
+</thead>
+<tbody>
+<tr><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+
+:::

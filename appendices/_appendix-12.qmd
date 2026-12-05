@@ -1,0 +1,14 @@
+## ক্রোড়পত্র-১২ {#sec-appendix-12}
+
+{নির্দেশ নম্বর-৯৫(৫)}
+
+### বিনষ্টযোগ্য নথিসমূহের নিবন্ধনবহি
+
+[ওয়ার্ড ফাইল ডাউনলোড করুন (.docx)](appendix-downloads/appendix-12.docx){.btn .btn-primary download=""}
+
+::: {.table-responsive}
+
+<p style="text-align:center">.......................সনে নথিসমূহ বিনষ্ট করিতে হইবে।</p>
+<table class="table table-bordered"><thead><tr><th>ক্রমিক নম্বর</th><th>নথি সৃজনের তারিখ</th><th>নথি নম্বর ও বিষয়</th><th>শ্রেণিবিন্যাস (খ, গ, ঘ)</th></tr><tr><th>১</th><th>২</th><th>৩</th><th>৪</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr></tbody></table>
+
+:::

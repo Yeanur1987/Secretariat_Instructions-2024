@@ -1,0 +1,19 @@
+## ক্রোড়পত্র-১১ {#sec-appendix-11}
+
+(নির্দেশ নম্বর-৮৮)
+
+### প্রদেয় প্রতিবেদন এবং বিবরণীর নিবন্ধনবহি
+
+[ওয়ার্ড ফাইল ডাউনলোড করুন (.docx)](appendix-downloads/appendix-11.docx){.btn .btn-primary download=""}
+
+::: {.table-responsive}
+
+<p style="text-align:center">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</p>
+<p style="text-align:center">……….. মন্ত্রণালয়/বিভাগ</p>
+<p style="text-align:center">………….শাখা</p>
+<p style="text-align:center">www.-------.gov.bd</p>
+<p style="text-align:center">মাসিক/ত্রৈমাসিক/ষান্মাসিক/বাৎসরিক প্রতিবেদন এবং বিবরণী</p>
+<p style="text-align:center">----------তারিখে প্রদেয় প্রতিবেদন এবং বিবরণী</p>
+<table class="table table-bordered"><thead><tr><th>ক্রমিক সংখ্যা</th><th>বিষয়</th><th>প্রেরণের নির্দিষ্ট তারিখ</th><th>যে তারিখে প্রেরিত হইল</th><th>মন্তব্য</th></tr><tr><th>১</th><th>২</th><th>৩</th><th>৪</th><th>৫</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>
+
+:::

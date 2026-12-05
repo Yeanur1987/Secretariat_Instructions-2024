@@ -1,0 +1,55 @@
+project:
+  type: book
+  resources:
+    - "appendix-downloads/*.docx"
+
+book:
+  title: "সচিবালয় নির্দেশমালা, ২০২৪"
+  subtitle: "চতুর্থ সংস্করণ (সংশোধিত পুনর্মুদ্রণ, অক্টোবর ২০২৬)"
+  author: "জনপ্রশাসন মন্ত্রণালয়"
+
+  search: true
+  page-navigation: true
+
+  sidebar:
+    style: docked
+    background: light
+    collapse-level: 1
+
+  chapters:
+    - index.qmd
+    - chapter01.qmd
+    - chapter02.qmd
+    - chapter03.qmd
+    - chapter04.qmd
+    - chapter05.qmd
+    - chapter06.qmd
+    - chapter07.qmd
+    - chapter08.qmd
+
+  appendices:
+    - appendices.qmd
+
+lang: bn
+
+format:
+  html:
+    theme: cosmo
+    # css: styles.css
+
+    mainfont: "Noto Serif Bengali"
+    fontsize: 18px
+    linestretch: 1.8
+
+    toc: true
+    toc-title: "এই অধ্যায়ের সূচিপত্র"
+    toc-location: right
+    toc-depth: 3
+    toc-expand: 2
+
+    number-sections: false
+    smooth-scroll: true
+    link-external-newwindow: true
+
+editor: source
+

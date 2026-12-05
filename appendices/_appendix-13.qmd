@@ -1,0 +1,18 @@
+## ক্রোড়পত্র-১৩ {#sec-appendix-13}
+
+{নির্দেশ নম্বর-৯৫(৬)(ক)}
+
+### পত্রাদির তালিকা
+
+[ওয়ার্ড ফাইল ডাউনলোড করুন (.docx)](appendix-downloads/appendix-13.docx){.btn .btn-primary download=""}
+
+::: {.table-responsive}
+
+<p style="text-align:center">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</p>
+<p style="text-align:center">……….. মন্ত্রণালয়/বিভাগ</p>
+<p style="text-align:center">………….শাখা</p>
+<p style="text-align:center">www.-------.gov.bd</p>
+<p style="text-align:center">নথি নম্বর ....................................</p>
+<p>ক/খ শ্রেণি রেকর্ডকৃত হিসাবে (স্থায়ী/......................বৎসর)</p>
+
+:::
