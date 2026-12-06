@@ -1,5 +1,7 @@
+
 project:
   type: book
+  output-dir: docs
   resources:
     - "appendix-downloads/*.docx"
 
@@ -35,9 +37,9 @@ lang: bn
 format:
   html:
     theme: cosmo
-    # css: styles.css
+    css: styles.css
 
-    mainfont: "Noto Serif Bengali"
+    mainfont: "Noto Sans Bengali"
     fontsize: 18px
     linestretch: 1.8
 
@@ -46,11 +48,9 @@ format:
     toc-location: right
     toc-depth: 3
     toc-expand: 2
-    css: styles.css
 
     number-sections: false
     smooth-scroll: true
     link-external-newwindow: true
 
 editor: source
-

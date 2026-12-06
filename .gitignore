@@ -17,3 +17,5 @@
 # Sensitive environment variables
 .Renviron
 .env
+/.quarto/
+**/*.quarto_ipynb
