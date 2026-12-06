@@ -46,6 +46,7 @@ format:
     toc-location: right
     toc-depth: 3
     toc-expand: 2
+    css: styles.css
 
     number-sections: false
     smooth-scroll: true
