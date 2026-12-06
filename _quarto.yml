@@ -39,7 +39,7 @@ format:
     theme: cosmo
     css: styles.css
 
-    mainfont: "Noto Sans Bengali"
+    mainfont: "Noto Serif Bengali"
     fontsize: 18px
     linestretch: 1.8
 
